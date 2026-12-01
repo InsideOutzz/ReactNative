@@ -1,20 +1,12 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import DoniScreen from './screens/DoniScreen';
+import JOJOScreen from './screens/JOJOScreen';
+import Randomscreen from './screens/Randomscreen';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Insert some cool stuff here</Text>
-      <StatusBar style="auto" />
-    </View>
+   <Randomscreen></Randomscreen>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#762c88',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
