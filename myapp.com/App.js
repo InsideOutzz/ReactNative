@@ -6,7 +6,7 @@ import Randomscreen from './screens/Randomscreen';
 
 export default function App() {
   return (
-   <Randomscreen></Randomscreen>
+   <JOJOScreen></JOJOScreen>
   );
 }
 
