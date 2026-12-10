@@ -39,6 +39,11 @@ function MainScreen({ navigation }) {
         title="Go to Donje Screen"
         onPress={() => navigation.navigate('Donje')}
       />
+
+        <Button
+        title="Go to List Screen"
+        onPress={() => navigation.navigate('List')}
+      />
     </View>
   );
 }
