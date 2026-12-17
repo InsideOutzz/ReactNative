@@ -44,6 +44,11 @@ function MainScreen({ navigation }) {
         title="Go to List Screen"
         onPress={() => navigation.navigate('List')}
       />
+
+      <Button
+        title="Go to Button Screen"
+        onPress={() => navigation.navigate('ButtonScreen')}
+      />
     </View>
   );
 }

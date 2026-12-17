@@ -5,6 +5,7 @@ import { createStackNavigator } from '@react-navigation/stack';
 import JOJOScreen from './screens/JOJOScreen';
 import DonjeScreen from './screens/DonjeScreen';
 import ListScreen from './screens/ListScreen';
+import ButtonScreen from './screens/ButtonScreen';
 
 const Stack = createStackNavigator();
 
@@ -27,6 +28,12 @@ export default function App() {
           name="List"
           component={ListScreen}
         />
+
+        <Stack.Screen
+          name="ButtonScreen"
+          component={ButtonScreen}
+        />
+
 
       </Stack.Navigator>
     </NavigationContainer>
