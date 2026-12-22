@@ -6,13 +6,20 @@ import JOJOScreen from './screens/JOJOScreen';
 import DonjeScreen from './screens/DonjeScreen';
 import ListScreen from './screens/ListScreen';
 import ButtonScreen from './screens/ButtonScreen';
+import MenuScreen from './screens/MenuScreen';
+
 
 const Stack = createStackNavigator();
 
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator initialRouteName="Main">
+      <Stack.Navigator initialRouteName="Menu">
+
+        <Stack.Screen
+          name="Menu"
+          component={MenuScreen}
+        />
 
         <Stack.Screen
           name="Main"
