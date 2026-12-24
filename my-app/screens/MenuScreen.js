@@ -24,6 +24,14 @@ function MenuScreen({navigation}){
                 <Text> Go To JOJOScreen</Text>
 
              </TouchableOpacity>
+
+               <TouchableOpacity style={styles.customButton}
+             activeOpacity={0.5}
+             onPress={()=>navigation.navigate('Student')}>
+
+                <Text> Go To StudentScreen</Text>
+
+             </TouchableOpacity>
          
 
              <Button
